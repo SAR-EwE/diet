@@ -1,0 +1,9 @@
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+Rplots.pdf
+# outputs live on OneDrive (see paths.R)
+*.xlsx
+*.pdf
+SAR_diet_db/

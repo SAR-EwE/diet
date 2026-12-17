@@ -1,0 +1,63 @@
+sheet,predator,predsciname,predcommon,pd_full_group,pd_modnumber,note
+XX Gag,XX Gag,Mycteroperca microlepis,gag,Gag grouper,,sheet flagged XX by author
+Silver Hake,Silver Hake,Merluccius bilinearis,silver hake,,,NE species; not in SAR full model
+Temporary Whales and Dolphins,Fin whale,Balaenoptera physalus,fin whale,Baleen whales,,
+Temporary Whales and Dolphins,Humpback whale,Megaptera novaeangliae,humpback whale,Baleen whales,,
+Temporary Whales and Dolphins,Right whale,Eubalaena glacialis,North Atlantic right whale,Baleen whales,,
+Temporary Whales and Dolphins,Sei whale,Balaenoptera borealis,sei whale,Baleen whales,,
+Temporary Whales and Dolphins,Minke whale,Balaenoptera acutorostrata,minke whale,Baleen whales,,
+Temporary Whales and Dolphins,Pilot whale,Globicephala macrorhynchus,short-finned pilot whale,Pilot whales,,
+Temporary Whales and Dolphins,Bottlenose dolphin,Tursiops truncatus,bottlenose dolphin,Coastal bottlenose dolphin,,
+Temporary Whales and Dolphins,Common dolphin,Delphinus delphis,common dolphin,Offshore dolphins,,
+Pauly Whales and Dolphins,Fin whale,Balaenoptera physalus,fin whale,Baleen whales,,
+Pauly Whales and Dolphins,Minke whale,Balaenoptera acutorostrata,minke whale,Baleen whales,,
+Pauly Whales and Dolphins,Humpback whale,Megaptera novaeangliae,humpback whale,Baleen whales,,
+Pauly Whales and Dolphins,Sowerby's beak,Mesoplodon bidens,Sowerby's beaked whale,Beaked whales,,
+Pauly Whales and Dolphins,Blainville's beak,Mesoplodon densirostris,Blainville's beaked whale,Beaked whales,,
+Pauly Whales and Dolphins,Cuvier's beak,Ziphius cavirostris,Cuvier's beaked whale,Beaked whales,,
+Pauly Whales and Dolphins,Sperm,Physeter macrocephalus,sperm whale,Sperm whales,,
+Pauly Whales and Dolphins,Pygmy sperm,Kogia breviceps,pygmy sperm whale,Sperm whales,,
+Pauly Whales and Dolphins,Dwarf sperm,Kogia sima,dwarf sperm whale,Sperm whales,,
+Pauly Whales and Dolphins,Risso's,Grampus griseus,Risso's dolphin,Offshore dolphins,,
+Pauly Whales and Dolphins,Striped,Stenella coeruleoalba,striped dolphin,Offshore dolphins,,
+Pauly Whales and Dolphins,Atl. Spotted,Stenella frontalis,Atlantic spotted dolphin,Offshore dolphins,,
+Pauly Whales and Dolphins,Common,Delphinus delphis,common dolphin,Offshore dolphins,,
+Pauly Whales and Dolphins,Bottlenose,Tursiops truncatus,bottlenose dolphin,Coastal bottlenose dolphin,,
+Pauly Whales and Dolphins,Short-finned,Globicephala macrorhynchus,short-finned pilot whale,Pilot whales,,
+Manatees,Manatees,Trichechus manatus,Florida manatee,Manatees,,
+RockBank Seabass,RockBank Seabass,Centropristis philadelphica,rock sea bass,Rock/bank seabass,,also bank sea bass C. ocyurus
+Gray Snapper,Gray Snapper,Lutjanus griseus,gray snapper,Gray snapper,,
+Gray snapper - FIM,Gray snapper - FIM,Lutjanus griseus,gray snapper,Gray snapper,,
+Atlantic manta and devil ray,Atlantic manta and devil ray,Mobula birostris,giant manta ray,Pelagic rays,,also devil rays Mobula spp.
+Atlantic Cutlassfish,Atlantic Cutlassfish,Trichiurus lepturus,Atlantic cutlassfish,,,
+Least Tern,Least Tern,Sternula antillarum,least tern,Birds shelf piscivores,,
+Brown Pelican,Brown Pelican,Pelecanus occidentalis,brown pelican,Birds shelf piscivores,,
+Laughing Gull,Laughing Gull,Leucophaeus atricilla,laughing gull,Birds shelf piscivores,,
+Manx Shearwater,Manx Shearwater,Puffinus puffinus,Manx shearwater,Birds oceanic piscivores,,
+Northern Gannet,Northern Gannet,Morus bassanus,northern gannet,Birds oceanic piscivores,,
+Osprey,Osprey,Pandion haliaetus,osprey,Birds raptors,,
+Bald Eagle,Bald Eagle,Haliaeetus leucocephalus,bald eagle,Birds raptors,,
+Great Blue Heron,Great Blue Heron,Ardea herodias,great blue heron,Birds wading piscivores,,
+Great Egret,Great Egret,Ardea alba,great egret,Birds wading piscivores,,
+Surf Scoter,Surf Scoter,Melanitta perspicillata,surf scoter,Birds shelf invertivores,,
+American Oystercatcher,American Oystercatcher,Haematopus palliatus,American oystercatcher,Birds shelf invertivores,,
+Northern Pintail,Northern Pintail,Anas acuta,northern pintail,Birds herbivores,,
+Blue-winged Teal,Blue-winged Teal,Spatula discors,blue-winged teal,Birds herbivores,,
+Semipalmated Sandpiper,Semipalmated Sandpiper,Calidris pusilla,semipalmated sandpiper,Birds shorebirds,,
+Piping Plover,Piping Plover,Charadrius melodus,piping plover,Birds shorebirds,,
+Common Thresher,Common Thresher,Alopias vulpinus,common thresher,Pelagic sharks,,
+Oceanic whitetip,Oceanic whitetip,Carcharhinus longimanus,oceanic whitetip shark,Pelagic sharks,,
+Spanish mackerel juv - FIM,Spanish mackerel juv - FIM,Scomberomorus maculatus,Spanish mackerel,Juv spanish mackerel,,
+Spiny Lobster,Spiny Lobster,Panulirus argus,Caribbean spiny lobster,Spiny lobster,,
+Carnivorous zooplankton - Ichth,Carnivorous zooplankton - Ichth,,carnivorous zooplankton,Carnivorous zooplankton,,group-level diet
+Stone crab,Stone crab,Menippe mercenaria,Florida stone crab,Stone crabs,,
+Blue crab,Blue crab,Callinectes sapidus,blue crab,Blue crabs,,
+Stomatopods,Stomatopods,Stomatopoda,mantis shrimps,Stomatopods,,group-level diet
+Squid,Squid,Loliginidae,inshore squids,Squids,,group-level diet
+Rock shrimps,Rock shrimps,Sicyonia brevirostris,brown rock shrimp,Rock shrimps,,
+Lionfish - SAR,Lionfish - SAR,Pterois volitans,red lionfish,Red lionfish,,may include P. miles
+Schoolmaster 1995,Schoolmaster 1995,Lutjanus apodus,schoolmaster,Other shallow snapper,,
+Mutton and Dog Snappers,Mutton and Dog Snappers,Lutjanus analis,mutton snapper,Mutton snapper,,combined mutton and dog snapper (L. jocu) list
+King Mackerel (Juveniles),King Mackerel (Juveniles),Scomberomorus cavalla,king mackerel,Juvenile king mackerel,,cover page spells it Scomberomus
+Spanish Mackerel (Juveniles),Spanish Mackerel (Juveniles),Scomberomorus maculatus,Spanish mackerel,Juv spanish mackerel,,cover page spells it Scomberomus
+Lionfish,Lionfish,Pterois volitans,red lionfish,Red lionfish,,cover page: Pterois sp.; may include P. miles

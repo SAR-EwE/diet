@@ -1,0 +1,75 @@
+raw_group,full_group,ui_group,note
+Bivales/oysters,Bivalves/oysters,,typo
+Estuarine polycheates,Estuarine polychaetes,,typo
+Offshore infuanal crustaceans,Offshore infaunal crustaceans,,typo
+Offshore infauncal crustaceans,Offshore infaunal crustaceans,,typo
+Estuarine infuanal crustaceans,Estuarine infaunal crustaceans,,typo
+Estuarine infuanal crustacea,Estuarine infaunal crustaceans,,typo
+Estuarine infaunal crustacea,Estuarine infaunal crustaceans,,truncated
+Pelagic coastal pisicivores,Pelagic coastal piscivores,,typo
+Mega-invertabrate predators,Mega-invertebrate predators,,typo
+Mega-inverterbate predators,Mega-invertebrate predators,,typo
+Carniverous jellies,Carnivorous jellies,,typo
+Ecrusting fauna,Encrusting fauna,,typo
+Enrusting fauna,Encrusting fauna,,typo
+Icthyoplankton,Ichthyoplankton,,typo
+Silverides,Silversides,,typo
+Silversides*,Silversides,,
+Deep-burrpwing infauna,Deep burrowing infauna,,typo
+Deep-burrowing infauna,Deep burrowing infauna,,
+Sygnathids,Syngnathids,,typo
+Alamco jack,Almaco jack,,typo
+Rock shimps,Rock shrimps,,typo
+Rock shrimp,Rock shrimps,,
+Vermillion snapper,Vermilion snapper,,typo
+Shads,Shad,,
+Echinoderms/gastropods,Echinoderms and gastropods,,
+Demersal coastal omnivore,Demersal coastal omnivores,,
+Juvenile spanish mackerel,Juv spanish mackerel,,
+Juv king mackerel,Juvenile king mackerel,,
+Red snapper,Red snapper age 0,,prey default to youngest stanza
+Other deep groupers/tilefish,Other deep grouper,,
+Other grunt,Other grunts,,
+White grunts,White grunt,,
+Estuarine detritus,Estuarine benthic detritus,,
+Detritus,Offshore benthic detritus,,
+Calico scallops,Bivalves/oysters,,
+OTHER CARANGIDS,Other jacks,,
+OTHER CLUPEIDS,Herrings,,
+Banded rudderfish,Other jacks,,
+Birds - oceanic piscivores,Birds oceanic piscivores,,
+Oceanic piscivores,Birds oceanic piscivores,,bird groups in seabird/shark diets
+Birds - herbivores,Birds herbivores,,
+Herbivores,Birds herbivores,,bird groups in seabird/shark diets
+Birds - shelf invertivores,Birds shelf invertivores,,
+Shelf invertivores,Birds shelf invertivores,,bird groups in seabird/shark diets
+Birds - Shelf piscivores,Birds shelf piscivores,,
+Shelf piscivores,Birds shelf piscivores,,bird groups in seabird/shark diets
+Birds - wading piscivores,Birds wading piscivores,,
+Wading piscivores,Birds wading piscivores,,bird groups in seabird/shark diets
+Shorebirds,Birds shorebirds,,
+Import,,import,outside the model
+Other fishes,,UI fish,
+UNGROUPED FISH,,UI fish,
+UNGROUPED FISHES,,UI fish,
+UNGROUPED FISH BITS,,UI fish,
+UNGROUPED FISH DATA,,UI fish,
+UNGROUPED FISH MASS,,UI fish,
+UNKNOWN FISH,,UI fish,
+UNKNOWN FISHES,,UI fish,
+UNIDENTIFIED FISHES,,UI fish,
+UNGROUPED SCOMBRID,,UI fish,
+UNGROUPED CRUSTACEANS,,UI crustaceans,
+UNGROUPED CRUSTACEAN,,UI crustaceans,
+UNGROUPED CRUSTACEA,,UI crustaceans,
+UNGROUPED DECAPODS,,UI crustaceans,
+UNGROUPED SHRIMP,,UI crustaceans,
+UNGROUPED CEPHALOPOD,,UI cephalopods,
+UNGROUPED MOLLUSK,,UI molluscs,
+UNGROUPED WORMS,,UI invertebrates,
+UNGROUPED MASS,,not prey,unidentified material
+UNGROUPED DATA,,not prey,unidentified material
+UNGROUPED MEAT,,not prey,unidentified material
+UNGROUPED,,not prey,unidentified material
+??,,not prey,
+N/A,,not prey,
